@@ -239,7 +239,7 @@ GameObject:
   - component: {fileID: 8360226850726656960}
   - component: {fileID: 5976585226731841148}
   - component: {fileID: 6963563648721102112}
-  - component: {fileID: 5878656558815448425}
+  - component: {fileID: 8077352746215618469}
   m_Layer: 0
   m_Name: Player_Firstperson
   m_TagString: Untagged
@@ -277,8 +277,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   controls: {fileID: 0}
-  speed: 4000
-  rb: {fileID: 0}
+  speed: 10
+  rb: {fileID: 5976585226731841148}
 --- !u!54 &5976585226731841148
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -302,7 +302,7 @@ Rigidbody:
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
   m_UseGravity: 1
-  m_IsKinematic: 1
+  m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
@@ -329,7 +329,7 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &5878656558815448425
+--- !u!114 &8077352746215618469
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -338,11 +338,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 7357606639088244063}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2a1b5d15b7d93094c8f21061b11da0be, type: 3}
+  m_Script: {fileID: 11500000, guid: 04d456404fbc98340ad90513e7964448, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CameraContoller
+  m_EditorClassIdentifier: Assembly-CSharp::CameraRotation
   controls: {fileID: 0}
-  Player: {fileID: 0}
-  cameraSpeed: 0
+  rotationSpeed: 1
   xRotation: 0
   yRotation: 0
+  PlayerTransform: {fileID: 8862419007033585183}
+  CameraTransform: {fileID: 6481639162525400461}
