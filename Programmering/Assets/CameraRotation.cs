@@ -19,13 +19,12 @@ public class CameraRotation : MonoBehaviour
     void Update()
     {
         Vector2 input = controls.action.ReadValue<Vector2>();
-        Debug.Log(input);
         Vector3 eulerAngles = transform.eulerAngles;
 
         yRotation += rotationSpeed * input.x;
         xRotation -= rotationSpeed * input.y;
 
-       // xRotation = Mathf.Clamp(xRotation, -90, 90);
+        xRotation = Mathf.Clamp(xRotation, -90, 90);
         eulerAngles.x = xRotation;
         eulerAngles.y = yRotation;
 

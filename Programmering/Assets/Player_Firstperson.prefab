@@ -240,6 +240,7 @@ GameObject:
   - component: {fileID: 5976585226731841148}
   - component: {fileID: 6963563648721102112}
   - component: {fileID: 8077352746215618469}
+  - component: {fileID: 3321549159505097410}
   m_Layer: 0
   m_Name: Player_Firstperson
   m_TagString: Untagged
@@ -277,8 +278,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   controls: {fileID: 0}
-  speed: 10
+  Jump: {fileID: 0}
+  speed: 100
   rb: {fileID: 5976585226731841148}
+  JumpPower: 0
 --- !u!54 &5976585226731841148
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -342,8 +345,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraRotation
   controls: {fileID: 0}
-  rotationSpeed: 1
+  rotationSpeed: 0.2
   xRotation: 0
   yRotation: 0
   PlayerTransform: {fileID: 8862419007033585183}
   CameraTransform: {fileID: 6481639162525400461}
+--- !u!114 &3321549159505097410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7357606639088244063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15270c67ec520ce4d9313e4aafaeeda1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  Interact: {fileID: 0}
+  pickuppables:
+    serializedVersion: 2
+    m_Bits: 8
+  CameraTransform: {fileID: 6481639162525400461}
+  grabDistance: 2
+  isPickedUp: 0
+  box: {fileID: 0}
